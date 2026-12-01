@@ -55,7 +55,7 @@ A backend-first application that receives WhatsApp messages, interprets financia
 * FastAPI backend with layered architecture
 * PostgreSQL + SQLAlchemy + Alembic
 * Evolution API webhooks
-* Gemini AI integration
+* OpenAI integration
 * Dockerized environment
 * Idempotency and concurrent processing
 * Security-oriented configuration
